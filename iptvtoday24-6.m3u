@@ -1,0 +1,26 @@
+#EXTM3U
+#EXTINF:-1,هــــــــــام جداااا
+https://iptvm3u.netlify.app/iptvm3u.mp4
+#EXTINF:-1, iptvm3u.netlify.app لتحديث الملف متوفر على موقع 
+https://iptvm3u.netlify.app/iptvm3u.mp4
+
+
+#EXTINF:-1 tvg-name="beIN Sports Max 1 4K" group-title="beIN MAX 4K كاس العالم",beIN Sports Max 1 4K
+http://rafiontools.store:8080/62927374738998/27137325284748/460861
+#EXTINF:-1 tvg-name="beIN Sports Max 1 HD" group-title="beIN MAX HD كاس العالم",beIN Sports Max 1 HD
+http://rafiontools.store:8080/62927374738998/27137325284748/460862
+#EXTINF:-1 tvg-name="beIN Sports Max 1 SD" group-title="beIN MAX SD كاس العالم",beIN Sports Max 1 SD
+http://rafiontools.store:8080/62927374738998/27137325284748/460863
+#EXTINF:-1 tvg-name="beIN Sports Max 2 4K" group-title="beIN MAX 4K كاس العالم",beIN Sports Max 2 4K
+http://rafiontools.store:8080/62927374738998/27137325284748/460864
+#EXTINF:-1 tvg-name="beIN Sports Max 2 HD" group-title="beIN MAX HD كاس العالم",beIN Sports Max 2 HD
+http://rafiontools.store:8080/62927374738998/27137325284748/460865
+#EXTINF:-1 tvg-name="beIN Sports Max 2 SD" group-title="beIN MAX SD كاس العالم",beIN Sports Max 2 SD
+http://rafiontools.store:8080/62927374738998/27137325284748/460866
+#EXTINF:-1 tvg-name="beIN Sports Max 3 4K" group-title="beIN MAX 4K كاس العالم",beIN Sports Max 3 4K
+http://rafiontools.store:8080/62927374738998/27137325284748/460867
+#EXTINF:-1 tvg-name="beIN Sports Max 3 HD" group-title="beIN MAX HD كاس العالم",beIN Sports Max 3 HD
+http://rafiontools.store:8080/62927374738998/27137325284748/460868
+#EXTINF:-1 tvg-name="beIN Sports Max 3 SD" group-title="beIN MAX SD كاس العالم",beIN Sports Max 3 SD
+http://rafiontools.store:8080/62927374738998/27137325284748/460869
+
